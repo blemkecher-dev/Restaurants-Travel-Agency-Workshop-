@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TastyBite Restaurant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe') center/cover no-repeat;
+      height: 80vh;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">TastyBite</a>
+    <div class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero d-flex align-items-center text-center text-white">
+  <div class="container">
+    <h1>Delicious Food Awaits</h1>
+    <button class="btn btn-warning mt-3">View Menu</button>
+  </div>
+</div>
+
+<!-- Menu Section -->
+<div class="container my-5">
+  <h2 class="text-center mb-4">Our Menu</h2>
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="card-img-top">
+        <div class="card-body">
+          <h5>Burger</h5>
+          <p>Juicy beef burger with cheese</p>
+          <strong>$8.99</strong>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="card-img-top">
+        <div class="card-body">
+          <h5>Pasta</h5>
+          <p>Italian creamy pasta</p>
+          <strong>$10.99</strong>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" class="card-img-top">
+        <div class="card-body">
+          <h5>Pizza</h5>
+          <p>Freshly baked pizza</p>
+          <strong>$12.99</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About Section -->
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1" class="img-fluid rounded">
+    </div>
+    <div class="col-md-6">
+      <h2>About Us</h2>
+      <p>We serve high-quality food made with love and fresh ingredients.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Section -->
+<div class="container my-5">
+  <h2 class="text-center">Contact Us</h2>
+  
+  <form class="row g-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Name">
+    </div>
+    <div class="col-md-6">
+      <input type="email" class="form-control" placeholder="Email">
+    </div>
+    <div class="col-12">
+      <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+    </div>
+    <div class="col-12 text-center">
+      <button class="btn btn-dark">Send Message</button>
+    </div>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3">
+  © 2026 TastyBite | Follow us on social media
+</footer>
+
+</body>
+</html>
